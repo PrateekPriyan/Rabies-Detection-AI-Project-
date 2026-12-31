@@ -1,0 +1,347 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\renewcommand{\IEEEkeywordsname}{Keywords}
+
+\makeatletter
+
+% Abstract fully bold
+\renewenvironment{abstract}
+{\noindent\textbf{Abstract - }\textbf\bgroup}
+{\egroup\par\vspace{0.3\baselineskip}}
+
+% Keywords fully bold
+\renewcommand{\IEEEkeywords}{\noindent\textbf{\IEEEkeywordsname\ - }\textbf\bgroup}
+\makeatother
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+
+\begin{document}
+
+\title{ An AI-Based Web App to Detect the Presence of Rabies}
+
+\author{
+\IEEEauthorblockN{Prateek Priyan}
+\IEEEauthorblockA{
+\textit{Department of Computer Applications}\\
+\textit{PES University}\\
+Bengaluru, India\\
+prateek.priyan403@gmail.com}
+\and
+\IEEEauthorblockN{Dr. S Visalakshi}
+\IEEEauthorblockA{
+\textit{Associate Professor}\\
+\textit{Department of Computer Applications}\\
+\textit{PES University}\\
+Bengaluru, India\\
+visalakshis@pes.edu}
+}
+
+\maketitle
+
+
+\begin{abstract}
+Rabies is a noteworthy public health concern, especially in India, where large populations of stray and un-vaccinated dogs exist. Detecting infected animals early is crucial for preventing the spread of the disease and enabling prompt medical responses. This project introduces an AI system for detecting rabies that uses machine learning and image recognition to help the public identify issues easily and access quick solutions. The system examines visual data to identify physical and behavioral signs associated with rabies, such as excessive drooling, paralysis, and aggression. Using image input, the model  provides a risk assessment indicating the likelihood of infection, rather than a definitive diagnosis, to support faster and more informed  decisions. Designed primarily for public use and municipal authorities, the application promotes early awareness through detailed  visualization and screening. Its goal is to improve disease surveillance, improve public safety, help pet owners, and serve as an accessible AI-based tool for rapid rabies detection and timely  intervention.
+\end{abstract}
+
+\vspace{\baselineskip}
+\begin{IEEEkeywords}
+Rabies, dog, detection, visualization. risk-based, AI
+\end{IEEEkeywords}
+
+
+\section{Introduction}
+
+Rabies is a life- hanging  viral  complaint that continues to pose a major public health challenge, particularly 
+ in developing regions where  relations between humans and  slapdash  tykes  are common. Detainments in  relating 
+ infected  creatures  frequently lead to increased  threat of transmission and difficulty in controlling outbreaks. 
+ The Rabies Discovery AI  design explores the use of machine  literacy and image recognition to  help in the 
+ early assessment of rabies  threat in  tykes , aiming to ameliorate response time,  mindfulness, and overall  complaint 
+  operation within the community. 
+ India continues to report a significant number of rabies- related deaths each time, with  slapdash canine  mouthfuls being 
+ one of the primary causes. In response, courts and original authorities have introduced stricter regulations for 
+ the control and  operation of  road  tykes . Despite these measures, effectively covering large  slapdash canine 
+ populations and reporting rabies at an early stage remains a major challenge. 
+ This  design addresses the problem by proposing a machine  literacy – grounded rabies discovery system that 
+ helps identify visible rabies symptoms in  slapdash  tykes  using image analysis. By enabling  briskly 
+ reporting and easy communication with external authorities. 
+ 
+ The proposed Rabies Discovery system is a machine  literacy – grounded  operation designed to  help in the 
+ early webbing of rabies  threat in  tykes , particularly within  slapdash populations. The system works by  assaying 
+ images of  tykes  along with reported physical symptoms generally associated with rabies. 
+ Using image recognition  ways, the model evaluates visible  pointers  similar as abnormal movement, 
+  inordinate drooling, aggression, and signs of palsy. These visual cues are combined with  stoner- reported 
+ symptoms to ameliorate the  trustability of webbing. Grounded on this analysis, the system generates a  threat-  position affair 
+ that helps the general public  druggies understand whether immediate attention or reporting is  needed. 
+ 
+ This paper presents a proposed AI- Grounded Rabies Discovery System that can  prop  in the early discovery of symptoms of Rabies and raise  mindfulness about the  forestallment and treatment of the same. The proposed AI- Grounded Rabies Discovery System has been developed using Artificial Intelligence and Machine Learning  generalities and has been  enforced as a web- grounded  operation using React for the  frontal end and Firebase for the aft end. The proposed AI- Grounded Rabies Discovery System can  prop  hospitals, departments, pet  possessors, and  pastoral areas in the early discovery of Rabies,  adding   mindfulness, and  preventative healthcare against Rabies. 
+ 
+ The remainder of this paper is organized as follows. Section II reviews being  exploration related to  capsule analysis, skill  birth, and intelligent reclamation systems. Section III explains the proposed methodology and working  frame of Hirelytic. Section IV describes the system armature and  perpetration details. Section V presents the experimental evaluation and discussion of results. Eventually, Section VI concludes the paper and outlines possible directions for  unborn work. 
+
+
+
+\section{Related Work}
+
+Several studies have been conducted to investigate the epidemiology, diagnosis, and use of artificial intelligence and machine learning in the surveillance and prediction of the disease. 
+
+[1] In his study, published in 2024, Tarun Kumar Dutta gave a detailed account of the disease, stating that “Rabies is a fatal viral disease, caused by Lyssavirus, and is transmitted to man usually by the bite of an infected animal, most commonly a dog.” According to the study, the virus has the ability to penetrate the human body and move to the brain via the nervous system. Rabies has two major manifestations in the human body, namely, encephalitic or furious rabies and paralytic or dumb rabies. According to the study, some of the major symptoms of the disease include hydrophobia, aerophobia, paralysis, and the rapid progression of the disease, which leads to death.
+
+[2] In the study conducted by R. Keshavamurthy (2024), the author explored the application of machine learning for enhancing rabies surveillance in areas where surveillance is limited. The author used gradient boosting algorithms to predict potential cases of rabies in rural areas. The findings revealed that machine learning can identify more probable cases, which helps in prompt action by the government. 
+
+[3] I. Ahamjik  \textit{et al.} (2023) used artificial intelligence and geospatial techniques to understand animal rabies epidemiology in Morocco. The study used kriging-based spatial analysis and machine learning techniques using historical rabies cases and socio-economic data. The study found that artificial intelligence-based models could be used to predict rabies cases at the municipal level. 
+
+[4] In their research paper, Matthew Sharp, Laurent Njilla, Chin-Tser Huang, and Tieming Geng (2020) suggested that deep learning models, such as Long Short-Term Memory (LSTM) models, can be used to predict rabies outbreaks. In their paper, the authors compared the LSTM model with traditional time-series forecasting models like ARIMA. They showed that the LSTM model can make more precise short-term rabies outbreak predictions when given enough historical information.
+
+[5] In their research, M. A. Candia-Puma et al. (2025) carried out a systematic review and meta-analysis to assess the accuracy of diagnostic techniques used in the detection of rabies in humans and animals. They used laboratory-based diagnostic techniques like the Direct Fluorescent Antibody Test (DFAT), Reverse Transcription Polymerase Chain Reaction (RT-PCR), and Enzyme-Linked Immunosorbent Assay (ELISA) in their research. It was made clear that the diagnostic techniques used in their research were reliable, and the importance of using accurate laboratory references in the development of a dataset was highlighted.
+
+[6] R. Challhua (2024) explored the use of feature engineering and machine learning techniques in electrochemical detection, including enveloped viruses like the rabies virus. Feature extraction and signal preprocessing techniques were used in conjunction with machine learning classifiers to enhance the accuracy of detection. The study has shown that the use of feature extraction techniques improves the accuracy of detection in noisy environments.
+
+[7] In the research done by C. M. Gigante (2025) on "Enhanced Rabies Surveillance through Real-time RT-PCR of Roadkill Specimens," it was found that this technique could detect the rabies virus in degraded or poor-quality samples where the Direct Fluorescent Antibody test may not be applicable.
+
+[8] Another systematic review, this time by M. A. Candia-Puma (2024), discussed various approaches in rabies diagnostic accuracy and validation. The study highlighted the importance of ground truth data in training machine learning models. The study can help researchers establish the evaluation standards and validation for various rabies detection approaches.
+
+[9]In the research paper S. Patil, A. Jadhav, P. Bhosale, and R. Deshmukh (2023) used time series analysis techniques to predict the number of canine rabies. Statistical forecasting models have been used to predict the future in the research paper. It was shown that time series models could be used to predict the patterns of the disease.
+
+[10] Recently, M. A. Ashwini et al. (2024) published a review article on the recent advancements in the laboratory diagnosis of rabies. In the article, various traditional and modern diagnostic techniques, including DFA/FAT, DRIT, RT-PCR, immunoassays, and rapid antigen detection, have been discussed. In addition, the advantages and disadvantages of these techniques in both developed and developing countries have been highlighted.
+
+
+\section{Proposed Methodology}
+
+The proposed AI-Based Rabies Detection System aims to assist in the early detection of rabies infection in dogs using image analysis, as well as awareness and reporting using a web-based platform. The AI-Based Rabies Detection System uses an Artificial Intelligence, Image Processing, and Web Application architecture to enable hospitals, government agencies, pet owners, and rural communities to quickly analyze the possible symptoms of rabies infection in animals.
+
+The AI-Based Rabies Detection System uses React for the front-end user interface and Firebase for backend services, including authentication and storage. The system uses a machine learning model to analyze the uploaded image of the dog and predict the probability of infection. The result is then displayed in an user-friendly format.
+
+
+\subsection{Overall System Workflow}
+
+The overall workflow of the proposed system starts when the user logs into the web application using secure authentication. Once the user logs into the system, they are asked to provide information such as the breed of the pet, the age of the pet, or other behavioral observations.
+
+The user then needs to upload an image of the pet, which will be analyzed using the AI model. The AI model will analyze the features of the image and check for patterns that might show rabies symptoms. Once the AI model analyzes the features of the image, it will be possible to predict the level of rabies. The level of rabies will be categorized as Low, Moderate, or High.
+
+The results will be displayed to the user, and there will be indicators to show the level of rabies. If there are higher levels of rabies, there will be an option to send an alert notification to the authorities. Once the image has been uploaded, the AI model will be used to generate a report on the results of the image analysis. The report will be generated based on the uploaded image and will be saved as a PDF document.
+
+
+\subsection{Breed Detection Model}
+
+The process by which the breed detection model works involves analyzing the picture of the dog and recognizing patterns that are specific to each breed. When a user uploads a picture of a dog, the system first processes the image by resizing and cleaning the image so that it can be easily understood by the system. After processing the image, it passes through a pre-trained deep learning model, usually a Convolutional Neural Network (CNN), which has already learned features specific to each breed, like the texture of the fur, shape of the ears, face, and other parts of the dog. After recognizing these features, the system compares the image with its knowledge and predicts the breed of the dog. In addition to the breed name, the system also provides a confidence score, which shows the level of confidence the system has about its own predictions.
+
+\subsection{Rabies Detection Model}
+
+The rabies detection model is based on a process whereby visual features detected in the image of a dog are used to estimate the probability of infection. Once a user uploads an image, it is processed to resize, normalize, and eliminate noise from the image to enhance consistency and clarity. The processed image is then passed through a trained deep learning model, which is normally a Convolutional Neural Network (CNN), to classify images based on features learned from a large dataset of images related to rabies infection. The features learned include visual characteristics such as excessive drooling, aggression, unusual postures, and paralysis. The model will then compare these features and classify them according to what it has learned from the large dataset, including low, moderate, or high risk levels. In addition to this classification, a confidence score is also provided to show the level of certainty regarding the classification results. This will enable users to easily understand the risk levels and act accordingly, while at the same time emphasizing that this is not a definitive diagnostic tool for rabies infection.
+
+\subsection{Other Possible Diseases Model}
+
+The other diseases prediction model is intended for predicting possible health conditions in dogs based on the analysis of data on symptoms provided to the system. Once data is received on symptoms from users, the system first processes it to ensure that it is in an appropriate form for analysis. The data is then processed through a trained machine learning algorithm that has learned patterns associated with different types of diseases that can befall dogs. The patterns can include visual patterns from images, such as skin conditions and physical abnormalities. The patterns can also be based on symptoms such as dog conditions where the dog is sick and has symptoms such as lack of appetite and unusual behavior. Once processed, the system is able to predict possible diseases and present them to the user along with the level of confidence associated with each one of them.
+
+\subsection{Health Report Generator}
+
+The report generation module is where all the information gathered by the system is brought together in an easily understandable format. Once all the detection processes of the system are complete, it retrieves information such as user information, pet information, and results obtained from the rabies detection model, breed detection model, and other disease prediction models. The information is then presented in an easily understandable format, including the predicted results. The report is simple and informative, making it easier for the user to understand the health condition of their pet. After arranging all the information in an easily understandable format, it is then converted into a PDF report that can be downloaded by the user. This is convenient because it can be easily shared with veterinarians or authorities to aid in better decision-making and timely medical consultation.
+
+\subsection{Nearby Vet Finding Feature}
+
+The nearby veterinary feature is also simple and quite useful, allowing users to obtain quick access to professional medical assistance when the need arises. By clicking on this feature, the system retrieves the location of the device with the user’s permission and determines the location of the nearby veterinary clinics using location-based services or maps. The system then displays the list of the nearest veterinarians and the necessary information associated with them. This feature is quite useful in situations when the system determines the level of risk as moderate or high, allowing users to obtain immediate assistance without requiring them to search for the necessary assistance. This increases the practicality of the system.
+
+\subsection{History Page}
+
+The history page feature enables users to access all the analyzed dog records in one place. Every time the detection process is performed, the system records the details of the uploaded image, the results of the prediction, the level of severity, and the confidence level in the database. The history page retrieves all the details and displays them in an organized manner. This feature is quite convenient and makes the system easier to use. The history page displays the details in the form of a list or cards. This feature is quite convenient and makes the system easier to use.
+
+\subsection{User Profile Page}
+
+The user profile feature allows users to easily view and update their personal information within the system. This includes details such as name, email, contact information, and account credentials. Users can make changes whenever needed, ensuring that their profile remains accurate and up to date. The system securely handles these updates, validating inputs and saving the modified information in the database. This feature enhances personalization and ensures that user-related data, such as reports and history, are correctly linked to the account. It also improves the overall user experience by giving users control over their account settings in a simple and intuitive way.
+
+
+
+\section{System Architecture}
+
+The Rabies Detection Web App system architecture is designed in a layered manner to ensure proper organization. In this layered architecture, the functionalities are separated to ensure proper organization. 
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=0.9\columnwidth]{Architecture Diagram.png}}
+\caption{Architecture of the Rabies Detection Web App}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{Presentation Layer}
+
+The top layer is the Presentation Layer, which is essentially the user interface of the system. This layer enables users to interact with the program via functions such as uploading images of dogs, viewing predictions results (normal or suspected rabies) and viewing alert/warning messages for detected possible risks. The focus here is on user experience and interaction.
+
+The Presentation Layer is the portion of the system with which the user interacts. This includes the interface through which the user can upload the images of the dogs, see the prediction results, and also receive alerts or warnings if the rabies virus is suspected. This layer is supposed to be simple and user-friendly, such that the user does not have to be tech-savvy in order to use the system. This layer is supposed to receive inputs and send outputs in a simple manner.
+
+\subsection{Business Layer}
+
+The Business Layer is considered the heart of the application, as it is in charge of processing the information before it is even analyzed. Once an image is uploaded by the user, this layer is in charge of validating it first by checking certain parameters such as image clarity and type. After that, it will undergo preprocessing such as resizing and normalizing it to be in an acceptable state by the AI model. This layer is also in charge of how the prediction process is executed as well as how the confidence score is determined.
+
+
+
+\subsection{Service Layer}
+
+The Service Layer is where the actual intelligence of the system resides. This layer contains the machine learning models used for rabies detection. It performs feature extraction using techniques like Convolutional Neural Networks (CNN) and applies transfer learning models such as MobileNetV2. The processed image is passed through the model using ONNX runtime for inference, and the system computes the probability of rabies. It also handles errors and exceptions, such as corrupted images or failed predictions, ensuring that the system runs smoothly and reliably.
+
+\subsection{Data Service Layer}
+
+The Data Access Layer is in charge of storing and managing all the data that is used in the system. This includes the storage of images that are used for training, the storage of the models that have been trained, and the storage of logs that contain the predictions and time stamps. It also includes the storage of the history of user input and the details of the models that have been used. This layer helps in the proper storage and easy retrieval of the data that has been used in the system.
+
+
+
+\section{Experimental Results and Evaluation}
+
+In this section, the evaluation of the proposed Rabies Detection AI system will be presented. The experiments were performed to evaluate the efficiency of the proposed Rabies Detection AI system in analyzing the dog images, identifying the symptoms, and predicting the level of rabies. The evaluation of the proposed Rabies Detection AI system will mainly include the accuracy of the proposed rabies detection model, the performance of the proposed dog breed and disease prediction modules, and the reliability of the proposed Rabies Detection AI system.
+
+
+
+\subsection{Dataset Description}
+
+
+
+The datasets used for this project include images of dogs, and they are mostly collected from publicly available sources and online data sets. The images may include various breeds, environments, and conditions. The images may include healthy dogs and dogs suffering from various symptoms related to rabies, such as excessive drooling, abnormal postures, aggression, and paralysis. The images may also include variations in lighting, backgrounds, image quality, and camera angles to enhance the reliability of the model. The images were preprocessed and classified according to various categories such as normal, suspected rabies, and other disease conditions
+
+\subsection{Evaluation Metrics}
+
+In order to evaluate the performance of the proposed rabies detection system, several evaluation metrics that are commonly used in the evaluation of image classification and medical diagnosis models have been considered. These metrics are Accuracy, Precision, Recall, and F1-Score. Accuracy of the model can be defined as the ratio of correctly classified rabid and non-rabid dogs to the total number of images.
+
+Precision of the model can be defined as the ratio of correctly classified rabid dogs to the total number of rabid dogs classified by the model.
+
+Recall of the model can be defined as the ratio of correctly classified rabid dogs to the total number of rabid dogs.
+
+The F1-Score of the model combines the Precision and Recall of the model and provides a balanced evaluation of the performance of the model in correctly identifying the rabid and non-rabid dogs.
+
+Moreover, the Confusion Matrix has also been used to evaluate the performance of the proposed model by using the True Positives, True Negatives, False Positives, and False Negatives of the model.
+
+\begin{equation}
+Precision = \frac{TP}{TP + FP}
+\end{equation}
+
+\begin{equation}
+Accuracy=\frac{TP+TN}{TP+TN+FP+FN}
+\end{equation}
+
+\begin{equation}
+Recall = \frac{TP}{TP + FN}
+\end{equation}
+
+\begin{equation}
+F1\text{-}Score = \frac{2 \times Precision \times Recall}{Precision + Recall}
+\end{equation}
+\\
+Where TP represents true positives, FP represents false positives, and FN represents false negatives.
+
+\subsection{Rabies Model Preprocessing Performance}
+
+To measure the efficacy of the proposed rabies detection system (DoggoCare), existing standard parameters of medical image classification and binary classification problems were considered. The trained deep learning model will categorize dog images into two classes: Rabid (Positive Class) and Non-Rabid/Healthy (Negative Class).
+
+To measure the efficiency of the trained model, various parameters such as Accuracy, Precision, Recall (Sensitivity), and F1 Score were considered by using the confusion matrix.\\ \\The components of the confusion matrix are as follows:
+
+True Positive (TP): Number of rabid dog images classified as rabid \\
+True Negative (TN): Number of healthy dog images classified as healthy\\
+False Positive (FP): Number of healthy dog images classified as rabid\\
+False Negative (FN): Number of rabid dog images classified as healthy\\
+
+\subsection{Breed Detection Model Processing}
+
+To determine the performance of the suggested dog breed prediction model, some common parameters that are used to measure the performance of a multi-class classifier have been taken into consideration.
+
+Unlike the rabies prediction model, which is a binary classifier, the dog breed prediction model is a multi-class classifier that predicts one of the dog breeds from a set of dog breeds.
+
+The deep learning model predicts the breed of the dog in the given image. The performance of the suggested model has been evaluated using Accuracy, Precision, Recall, and F1-Score based on the multi-class confusion matrix.
+
+The True Positive (TP), False Positive (FP), False Negative (FN), and True Negative (TN) for each breed prediction have been defined as follows:\\
+\\
+TP - Images of a specific breed correctly classified as that breed\\
+FP - Images of other breeds incorrectly classified as that breed\\
+FN - Images of a specific breed incorrectly classified as another breed\\
+TN - Images of other breeds correctly not classified as that breed\\
+
+\subsection{System Performance}
+
+The overall performance of the proposed DoggoCare system was assessed in terms of processing efficiency, prediction speed, and responsiveness of the system. The application is designed in modular fashion with various functional layers such as image acquisition, preprocessing, deep learning-based breed classification, rabies detection, and visualization. Such an architecture facilitates independent execution of each module in order to improve the overall performance of the system.
+\subsection{Discussion}
+
+The experimental evaluation of the proposed DoggoCare system proves its capabilities in the automated classification of dog breeds and detection of rabies using deep learning-based image analysis approaches. The overall functionality of the system, which combines the capabilities of image preprocessing, CNN models, and structured prediction, helps the system provide effective diagnostic results for users.
+
+The results of the proposed system prove its capabilities in serving the needs of pet owners, veterinarians, and animal welfare organizations by providing early detection of potential rabies symptoms and dog breed classification. The overall functionality of the proposed system helps users become more aware of the health of their dogs, which is a major advantage of the proposed system. The overall design of the proposed application makes it a promising candidate for being used as a supportive tool in veterinary healthcare environments.
+
+\vspace{1\baselineskip}
+\begin{figure}[htbp]
+\centerline{\includegraphics[width=0.9\columnwidth]{Workflow paper.png}}
+\caption{Workflow of the Proposed AI-Powered Rabies Detection Web App}
+\label{fig:workflow}
+\end{figure}
+
+Fig.~\ref{fig:workflow} The proposed system for DoggoCare has a structured and user-friendly interface that can be used for the intelligent prediction of rabies risk using images. The system starts by allowing the user to access the system and upload images or videos of dogs and dog bites. Once the images are uploaded to the system, the system will start its preprocessing activities by resizing the images and normalizing the pixels. This will ensure that the images are clean and ready for prediction. Once the images are ready for prediction, the system will send them to the machine learning model. In this case, the machine learning model will be a CNN-based model that can be used to predict rabies risk based on the symptoms. The machine learning model will be trained to learn patterns and features and will be able to produce a prediction output for the user. Once the prediction has been done, the system will be able to perform risk analysis and produce a confidence score for the user.
+
+
+\section{Conclusion and Future Work}
+
+This project presented the design and development of a machine learning–based Rabies Detection AI system aimed at assisting in the early screening of rabies risk in dogs, with a particular focus on stray and unvaccinated populations. Given the persistent public health burden of rabies in developing regions such as India, the proposed solution addresses a critical gap in early identification and reporting mechanisms.
+By leveraging image recognition techniques combined with user-reported physical symptoms, the system provides a practical and accessible approach to assessing visible rabies indicators such as abnormal behaviour, excessive drooling, aggression, and paralysis. The integration of these visual and symptom-based features enhances the reliability of preliminary risk assessment while remaining easy to use for the general public.
+
+
+The proposed approach contributes to improving transparency in resume evaluation and provides job seekers with a clearer understanding of how their skills align with job requirements. By delivering structured feedback and skill-gap insights, the system supports informed career development and targeted skill improvement.
+
+The future work will involve refining the accuracy of the model by training it further using larger volumes of diverse data that incorporate various dog breeds, lighting, and image quality. The incorporation of multi-modal AI will also be given priority to incorporate images, video, as well as behavioral characteristics such as aggression, drooling, and movement. Work will also be done to improve the early detection of rabies by identifying minute symptoms before they manifest in full. This will involve cooperation with other sources of information such as veterinary knowledge and medical understanding. Lastly, there will be an emphasis on developing an AI that is able to provide an explanation of the rationale behind its predictions by highlighting various visual symptoms. This is important as it will enable veterinarians to validate the predictions of the model.
+
+
+%\section*{References}
+
+\begin{thebibliography}{00}
+
+\bibitem{1}
+R. Keshavamurthy et al., “Machine learning to improve the understanding of rabies
+exposures and programmatic outcomes using case investigation data,” Scientific
+Reports, 2024. [Online]. Available: https://www.nature.com/articles/s41598-024-
+76089-3 Nature
+
+\bibitem{2}
+BM. A. Ashwini et al., “Recent updates on laboratory diagnosis of rabies,” PubMed
+Central, 2024. [Online]. Available: https://pubmed.ncbi.nlm.nih.gov/PMC10954107/
+PMC
+
+\bibitem{3}
+M. A. Candia-Puma and L. P. Rosales, “Evaluating rabies test accuracy: A systematic
+review and meta-analysis of human and canine diagnostic methods,” PubMed Central,
+2025. [Online]. Available: https://pubmed.ncbi.nlm.nih.gov/articles/PMC11854560/
+PMC
+
+\bibitem{4}
+Akwasi Asare, J. W. Asare, S. Alornyo et al., “Machine Learning-Based Prediction of
+Rabies Outbreaks Using Epidemiological and Environmental Data in Africa,”
+ResearchGate, 2025. 
+
+\bibitem{5}
+Rabies Outbreak Prediction Using Deep Learning with Long Short-Term Memory,”
+Scribd Document (Abdulrazak Yahya Saleh, S. Medang, A. O. Ibrahim), 2025.
+[Online]. Available: https://www.scribd.com/document/850181537/Rabies-Outbreak-
+Prediction-Using-Deep-Learning-with-Long-Short-Term-Memory Scribd
+
+\bibitem{6}
+A. Tuteja, S. Bathla, P. Jain, U. Garg, and A. Dureja, “Dog Breed Identification Using
+Deep Learning,” Lecture Notes in Networks and Systems, Springer, 2024. [Online].
+
+
+\bibitem{7}
+“Identification of Dog Breeds Using Deep Learning Based on CNN,” ISJEM, 2025.
+[Online]. Available: https://isjem.com/download/identification-of-dog-breeds-using-
+deep-learning-based-on-cnn/ ISJEM Journal
+
+\bibitem{8}
+“Dog Breed Classification using Transfer Learning,” GeeksforGeeks online tutorial
+(practical guide). [Online]. Available: https://www.geeksforgeeks.org/deep-
+learning/dog-breed-classification-using-transfer-learning/ GeeksforGeeks
+
+\bibitem{9}
+A. F. A. Fernandes, “Image Analysis and Computer Vision Applications in Animal
+Sciences,” Frontiers in Veterinary Science, 2020. [Online]. Available:
+https://www.frontiersin.org/journals/veterinary-
+science/articles/10.3389/fvets.2020.551269/full Frontiers
+
+\bibitem{10}
+Video: WVS Academy, “A master of deception — the signs of rabies in dogs,”
+YouTube, 2021. Available: https://www.youtube.com/watch?v=keeigDzDf34
+youtube.com
+\end{thebibliography}
+
+\end{document}

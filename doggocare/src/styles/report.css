@@ -1,0 +1,123 @@
+/* -------- REPORT LAYOUT -------- */
+
+.report-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(#ffbf9c, #ffc8a8);
+  padding: 40px 20px;
+}
+
+.report-card {
+  max-width: 900px;
+  margin: auto;
+  background: #fff7f2;
+  border-radius: 18px;
+  padding: 30px 35px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* -------- HEADINGS -------- */
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #8b4513;
+  margin-bottom: 25px;
+}
+
+/* -------- INPUTS -------- */
+
+.input-label {
+  display: block;
+  font-weight: 600;
+  margin: 15px 0 6px;
+  color: #5a3a1a;
+}
+
+.input-label span {
+  font-weight: 400;
+  font-size: 13px;
+  color: #777;
+}
+
+.text-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+}
+
+.text-input:focus {
+  border-color: #b5651d;
+}
+
+/* -------- BUTTONS -------- */
+
+.primary-btn {
+  margin-top: 25px;
+  background: #8b4513;
+  color: #fff;
+  border: none;
+  padding: 12px 26px;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.primary-btn:disabled {
+  background: #cfa98c;
+  cursor: not-allowed;
+}
+
+.secondary-btn {
+  background: #fff;
+  border: 1.5px solid #8b4513;
+  color: #8b4513;
+  padding: 12px 26px;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* -------- SUMMARY -------- */
+
+.summary-image {
+  width: 220px;
+  border-radius: 14px;
+  display: block;
+  margin: 20px auto;
+}
+
+.summary-block p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.summary-box {
+  background: #fff;
+  padding: 15px 18px;
+  border-radius: 12px;
+  margin-top: 18px;
+}
+
+.summary-box p {
+  margin: 5px 0;
+}
+
+.recommendation {
+  background: #fff1e6;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+/* -------- ACTION ROW -------- */
+
+.action-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
